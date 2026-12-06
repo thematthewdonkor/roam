@@ -22,7 +22,7 @@ function getDevMenuHint() {
   }
   const shortcut = Platform.OS === 'android' ? 'cmd+m (or ctrl+m)' : 'cmd+d';
   return (
-    <ThemedText type="small">
+    <ThemedText type="title">
       press <ThemedText type="code">{shortcut}</ThemedText>
     </ThemedText>
   );
@@ -35,12 +35,12 @@ export default function HomeScreen() {
         <ThemedView style={styles.heroSection}>
           <AnimatedIcon />
           <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
+            Welcome to roam
           </ThemedText>
         </ThemedView>
 
         <ThemedText type="code" style={styles.code}>
-          get started
+          Let's go roam 😀
         </ThemedText>
 
         <ThemedView type="backgroundElement" style={styles.stepContainer}>
@@ -86,7 +86,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   code: {
-    textTransform: 'uppercase',
+    textTransform: 'lowercase',
   },
   stepContainer: {
     gap: Spacing.three,
